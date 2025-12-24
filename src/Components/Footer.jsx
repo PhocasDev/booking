@@ -1,9 +1,10 @@
 
-
+import React from "react"
+import { Link } from "react-router"
 function Footer() {
   return (
     <div>
-      kghdh
+      
     </div>
   )
 }
