@@ -1,7 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router";
 import Home from "./Pages/Home";
-
-
 import ShowOuter from "./Components/ShowOuter";
 import Login from "./Pages/Login";
 import About from "./Pages/About";
